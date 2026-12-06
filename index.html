@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вокзал Щёлково — Главная</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <img src="img/logo.svg" alt="Логотип">
+      <span>Вокзал Щёлково</span>
+    </a>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="routes.html">Маршруты</a>
+      <a href="prices.html">Цены</a>
+      <a href="buy.html">Покупка билетов</a>
+      <a href="login.html" class="btn-outline">Вход</a>
+      <a href="register.html" class="btn">Регистрация</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Добро пожаловать на вокзал Щёлково</h1>
+  <p>Быстрый поиск билетов, актуальные маршруты и удобная покупка онлайн</p>
+
+  <form class="search-form" onsubmit="searchTrain(event)">
+    <input type="text" id="from" placeholder="Откуда" required>
+    <input type="text" id="to" placeholder="Куда" required>
+    <input type="date" id="date" required>
+    <button type="submit">Найти билеты</button>
+  </form>
+</section>
+
+<section class="features">
+  <div class="card">
+    <h3>🚆 Маршруты</h3>
+    <p>Более 40 направлений по Московской области и России</p>
+    <a href="routes.html">Смотреть →</a>
+  </div>
+  <div class="card">
+    <h3>💰 Цены</h3>
+    <p>Прозрачные тарифы: от 120 ₽ по пригородным направлениям</p>
+    <a href="prices.html">Узнать →</a>
+  </div>
+  <div class="card">
+    <h3>🎫 Билеты онлайн</h3>
+    <p>Покупка за 2 минуты, оплата картой, электронный билет</p>
+    <a href="buy.html">Купить →</a>
+  </div>
+</section>
+
+<section class="info">
+  <h2>О вокзале</h2>
+  <p>Вокзал Щёлково — транспортный узел Ярославского направления. 
+  Ежедневно обслуживает более 5 000 пассажиров. Работает круглосуточно.</p>
+  <ul>
+    <li>Адрес: г. Щёлково, Привокзальная площадь, 1</li>
+    <li>Телефон: +7 (496) 000-00-00</li>
+    <li>Режим работы: 24/7</li>
+  </ul>
+</section>
+
+<footer>
+  <p>© 2026 Вокзал Щёлково. Учебный проект.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
