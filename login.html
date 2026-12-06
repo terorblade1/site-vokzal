@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Вход — Вокзал Щёлково</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo"><img src="img/logo.svg"><span>Вокзал Щёлково</span></a>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="routes.html">Маршруты</a>
+      <a href="prices.html">Цены</a>
+      <a href="buy.html">Покупка билетов</a>
+      <a href="login.html" class="btn-outline">Вход</a>
+      <a href="register.html" class="btn">Регистрация</a>
+    </nav>
+  </div>
+</header>
+
+<main class="auth-container">
+  <h1>Вход в личный кабинет</h1>
+  <form class="auth-form" onsubmit="loginUser(event)">
+    <input type="email" placeholder="E-mail" required>
+    <input type="password" placeholder="Пароль" required>
+    <button type="submit">Войти</button>
+    <p>Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
+  </form>
+</main>
+
+<footer><p>© 2026 Вокзал Щёлково</p></footer>
+</body>
+</html>
