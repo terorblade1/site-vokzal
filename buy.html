@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Покупка билетов — Вокзал Щёлково</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo"><img src="img/logo.svg"><span>Вокзал Щёлково</span></a>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="routes.html">Маршруты</a>
+      <a href="prices.html">Цены</a>
+      <a href="buy.html">Покупка билетов</a>
+      <a href="login.html" class="btn-outline">Вход</a>
+      <a href="register.html" class="btn">Регистрация</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Покупка билета</h1>
+
+  <form class="buy-form" onsubmit="buyTicket(event)">
+    <label>Откуда:
+      <input type="text" id="bFrom" required>
+    </label>
+    <label>Куда:
+      <input type="text" id="bTo" required>
+    </label>
+    <label>Дата:
+      <input type="date" id="bDate" required>
+    </label>
+    <label>Тип билета:
+      <select id="bType">
+        <option value="full">Полный</option>
+        <option value="child">Детский</option>
+        <option value="student">Студенческий</option>
+        <option value="pension">Пенсионный</option>
+      </select>
+    </label>
+    <button type="submit">Оформить и оплатить</button>
+  </form>
+</main>
+
+<footer><p>© 2026 Вокзал Щёлково</p></footer>
+</body>
+</html>
